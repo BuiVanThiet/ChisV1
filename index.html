@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tiktok: binnanee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <img id="background-image" src="./back.png" alt="Background">
+    <div id="dark-overlay"></div>
+    <div id="canvas-container"></div>
+    <div id="ui-layer"><h1 id="main-title">Merry Xmas</h1><div id="mode-indicator">INTERACTIVE JAR</div>
+        <button id="upload-btn">📁 Thay đổi Album ảnh</button>
+        <input type="file" id="folder-input" webkitdirectory directory multiple style="display:none"></div>
+    <div id="start-overlay"><div class="start-btn">Click to Start</div><div class="start-note">♫ Last Christmas</div></div>
+    <div id="lyrics-container"><span id="lyrics-text">...</span></div>
+    <div id="webcam-wrapper"><div id="cam-overlay"><div class="rec-dot"></div><div class="rec-text">LIVE</div></div><div id="cam-stats">Initializing...</div><canvas id="webcam-canvas"></canvas></div>
+    <video id="input_video" style="display:none"></video>
+    <audio id="bg-music" src="./audio.mp3" loop></audio>
+
+    <script type="module" src="scrip.js">
+        
+    </script>
+</body>
+</html>
